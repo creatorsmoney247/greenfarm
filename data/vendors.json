@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "kaduna-grain",
+    "business_name": "Kaduna Grain Suppliers",
+    "email": "vendor1@greenfarm.ng",
+    "phone": "08030000001",
+    "whatsapp": "08030000001",
+    "location": "Kaduna"
+  },
+  {
+    "slug": "plateau-spice",
+    "business_name": "Plateau Spice Farms",
+    "email": "vendor2@greenfarm.ng",
+    "phone": "08030000002",
+    "whatsapp": "08030000002",
+    "location": "Plateau"
+  }
+]
